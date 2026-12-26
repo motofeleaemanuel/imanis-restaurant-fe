@@ -147,8 +147,15 @@
     "gallery": "Galería",
     "reserve": "Reservar una mesa"
   },
-  "SeasonalBanner": {
-    "holidayNotice": "Aviso de Festivos",
-    "message": "Estimados clientes, Cafetería Imanis permanecerá cerrada del 14/11/25 al 01/02/26 por VACACIONES. ¡FELICES FIESTAS!"
+  "HolidayNotice": {
+    "title": "Cerrado por",
+    "accent": "vacaciones",
+    "from": "20 dic 2026",
+    "until": "31 ene 2027",
+    "reopening": "Volvemos el <date>1 de febrero de 2027</date>.",
+    "wishes": "¡Gracias y felices fiestas!",
+    "pause": "Pausar animaciones",
+    "play": "Reanudar animaciones",
+    "language": "Idioma"
   }
 }
