@@ -147,8 +147,15 @@
     "gallery": "Gallery",
     "reserve": "Reserve a table"
   },
-  "SeasonalBanner": {
-    "holidayNotice": "Holiday Notice",
-    "message": "Dear customers, Cafeteria Imanis will be closed from 14/11/25 to 01/02/26 for HOLIDAYS. HAPPY HOLIDAYS!"
+  "HolidayNotice": {
+    "title": "Closed for",
+    "accent": "the holidays",
+    "from": "20 Dec 2026",
+    "until": "31 Jan 2027",
+    "reopening": "We reopen on <date>February 1, 2027</date>.",
+    "wishes": "Thank you and happy holidays!",
+    "pause": "Pause animations",
+    "play": "Resume animations",
+    "language": "Language"
   }
 }

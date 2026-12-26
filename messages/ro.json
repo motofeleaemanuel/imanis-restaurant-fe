@@ -147,8 +147,15 @@
     "reserve": "Rezervă o masă",
     "gallery": "Galerie"
   },
-  "SeasonalBanner": {
-    "holidayNotice": "Anunț de Sărbători",
-    "message": "Dragi clienți, Cafeneaua Imanis va fi închisă în perioada 14/11/25 - 01/02/26 pentru VACANȚĂ. SĂRBĂTORI FERICITE!"
+  "HolidayNotice": {
+    "title": "Închis de",
+    "accent": "sărbători",
+    "from": "20 dec 2026",
+    "until": "31 ian 2027",
+    "reopening": "Redeschidem pe <date>1 februarie 2027</date>.",
+    "wishes": "Mulțumim și sărbători fericite!",
+    "pause": "Oprește animațiile",
+    "play": "Pornește animațiile",
+    "language": "Limba"
   }
 }

@@ -1,0 +1,223 @@
+.notice {
+  --gold: #f3cf8d;
+  position: relative;
+  display: grid;
+  min-height: 100dvh;
+  grid-template-columns: 55% 45%;
+  background: linear-gradient(165deg, #040e20 0%, #0c2640 70%, #264562 100%);
+  color: #fffbf1;
+  font-family: var(--font-montserrat), sans-serif;
+}
+
+.notice canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.tree {
+  grid-area: 1 / 2;
+  margin: max(10svh, 84px) 9% 6svh -13%;
+}
+
+.header {
+  position: absolute;
+  inset: 0 0 auto;
+  display: flex;
+  align-items: center;
+  padding: max(3.9svh, 20px) 4.5vw 0;
+}
+
+.languages {
+  display: flex;
+  margin-left: auto;
+  gap: 4px;
+}
+
+.languages a {
+  display: grid;
+  position: relative;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #e6ecf5;
+}
+
+.languages a[aria-current], .languages a:hover {
+  color: var(--gold);
+}
+
+.languages a[aria-current]::after {
+  content: '';
+  position: absolute;
+  bottom: 4px;
+  width: 1.55em;
+  height: 1px;
+  background: currentColor;
+}
+
+.notice button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border-radius: 100px;
+}
+
+.notice :focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 4px;
+}
+
+.motion {
+  width: 40px;
+  height: 40px;
+  margin-left: 24px;
+  color: #fff9eb;
+  border: 1px solid #fff7e759;
+  background: #02132644;
+}
+
+.motion:hover {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.message {
+  position: relative;
+  grid-area: 1 / 1;
+  align-self: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: max(12svh, 98px) 0 max(12svh, 68px) 3vw;
+  text-shadow: 0 2px 20px #0005;
+}
+
+.ornament {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: var(--gold);
+  margin-bottom: clamp(12px, 3svh, 34px);
+}
+
+.ornament svg {
+  width: clamp(32px, 5svh, 52px);
+}
+
+.ornament::before, .ornament::after {
+  content: '';
+  width: clamp(70px, 7vw, 122px);
+  height: 7px;
+  background:
+    linear-gradient(90deg, transparent, currentColor) no-repeat center / 100% 1px,
+    linear-gradient(currentColor 0 0) no-repeat right / 7px 7px;
+  clip-path: polygon(0 0, calc(100% - 7px) 0, calc(100% - 7px) 50%, calc(100% - 3.5px) 0, 100% 50%, calc(100% - 3.5px) 100%, calc(100% - 7px) 50%, calc(100% - 7px) 100%, 0 100%);
+}
+
+.ornament::after {
+  transform: scaleX(-1);
+}
+
+.message h1 {
+  font: 500 clamp(54px, min(7.5vw, 11svh), 140px)/0.94 var(--holiday-display), Georgia, serif;
+  letter-spacing: -0.035em;
+}
+
+.message em {
+  display: block;
+  font-size: 1.1em;
+  color: var(--gold);
+}
+
+.dates {
+  display: flex;
+  align-items: center;
+  gap: 0.85em;
+  margin-top: clamp(25px, 5svh, 60px);
+  font-size: clamp(13px, 1.25vw, 21px);
+  text-transform: uppercase;
+  font-weight: 600;
+  letter-spacing: 0.105em;
+}
+
+.dates svg, .dates span {
+  color: var(--gold);
+}
+
+.dates span {
+  width: 1.8em;
+  background: currentColor;
+  height: 1px;
+  overflow: hidden;
+}
+
+.reopening {
+  margin-top: clamp(11px, 1.9svh, 28px);
+  font-size: clamp(14px, 1.3vw, 23px);
+  line-height: 1.5;
+}
+
+.reopening time {
+  font-weight: 600;
+}
+
+.wishes {
+  color: var(--gold);
+  margin-top: clamp(16px, 4svh, 44px);
+  font: 400 clamp(28px, min(3.15vw, 5.2svh), 60px)/1.15 var(--holiday-script), cursive;
+}
+
+.flourish {
+  width: clamp(120px, 12vw, 200px);
+  margin-top: clamp(14px, 3svh, 42px);
+  color: var(--gold);
+}
+
+@media (max-aspect-ratio: 1/1), (max-width: 580px) {
+  .notice {
+    grid-template-columns: 100%;
+    grid-template-rows: auto auto minmax(220px, 1fr);
+  }
+  .header {
+    position: relative;
+    grid-area: 1 / 1;
+    padding: max(16px, 2.5svh) 5vw 0;
+  }
+  .header img { width: min(24vw, 100px); }
+  .languages { gap: 0; }
+  .languages a { width: clamp(32px, 9.5vw, 42px); font-size: 12px; }
+  .motion { margin-left: 2.8vw; width: 36px; height: 36px; }
+  .message { grid-area: 2 / 1; padding: 2svh 12px 0; }
+  .ornament { gap: 9px; margin-bottom: 1.2svh; }
+  .ornament svg { width: clamp(24px, 3.5svh, 40px); }
+  .message h1 { font-size: clamp(45px, min(15vw, 7.6svh), 96px); }
+  .dates { margin-top: 2.9svh; font-size: clamp(12px, 3.3vw, 18px); gap: 0.62em; }
+  .dates svg { width: 1.32em; }
+  .reopening { margin-top: 1.2svh; font-size: clamp(13px, 3.5vw, 18px); }
+  .wishes { margin-top: 2svh; font-size: clamp(26px, 7.6vw, 46px); }
+  .flourish { width: 108px; margin-top: 1.5svh; }
+  .tree { grid-area: 3 / 1; margin: 2.5svh 4vw 3.5svh; }
+}
+
+@media (min-width: 581px) and (min-aspect-ratio: 1/1) and (max-height: 530px) {
+  .message { padding: 58px 0 30px 3vw; }
+  .message h1 { font-size: clamp(36px, 11svh, 54px); }
+  .header { padding-top: 10px; }
+  .header img { width: 76px; }
+  .tree { margin-top: 50px; }
+  .dates { margin-top: 4svh; font-size: 12px; }
+  .reopening { margin-top: 1.8svh; font-size: 13px; }
+  .wishes { margin-top: 3svh; font-size: clamp(23px, 3.8vw, 30px); }
+  .ornament { margin-bottom: 2svh; }
+  .ornament svg { width: 23px; }
+  .flourish { margin-top: 2svh; width: 100px; }
+}
